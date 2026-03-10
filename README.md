@@ -10,7 +10,9 @@
 
 ### 👨‍💻 About Me
 
-I am a results-driven **Software Developer and AI Engineer** with a passion for building robust, intelligent digital solutions. At [GMSK Industries](https://gmskindustries.github.io), I leverage Large Language Models (LLMs), deep full-stack architecture, and autonomous workflows to streamline software delivery and build highly capable AI agents.
+I am a results-driven **Software Developer, AI Engineer, and Prompt Engineer** with a passion for building robust, intelligent digital solutions. I leverage Large Language Models (LLMs), Machine Learning (ML), deep full-stack architecture, and autonomous workflows to streamline software delivery and build highly capable AI agents. 
+
+*(Note: I organize my personal open-source portfolio and independent passion projects under my personal brand, **[GMSK Industries](https://khans2002.github.io/gmskindustries.github.io/)**!)*
 
 - 🔭 I’m currently building **HindIDE**, a highly-customized, telemetry-free AI development environment.
 - 🌱 I’m currently exploring deep **Agentic RAG Pipelines**, **Local Model Routing**, and the **MERN** stack.
@@ -26,10 +28,15 @@ I am a results-driven **Software Developer and AI Engineer** with a passion for 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **AI, Data & Search** <br>
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF9900?style=for-the-badge&logo=openai&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-000000?style=for-the-badge&logo=ibm&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-black?style=for-the-badge&logo=ollama&logoColor=white)
@@ -56,13 +63,6 @@ I am a results-driven **Software Developer and AI Engineer** with a passion for 
 ---
 
 ### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Khans2002&show_icons=true&theme=nord&hide_border=true&include_all_commits=true&count_private=true" alt="Sameer's GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khans2002&layout=compact&theme=nord&hide_border=true" alt="Sameer's Top Languages"/>
-</div>
-
-<br>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Khans2002&theme=nord&hide_border=true" alt="Sameer's GitHub Streak"/>
